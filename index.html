@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UK SHOES — Step Different | Kani Mohammadke, Duhok</title>
+<meta name="description" content="UK SHOES — premium sneakers, boots & everyday kicks in Kani Mohammadke, Duhok, Iraq. Shop the collection.">
+<link rel="icon" href="assets/logo.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <img class="pre-img" src="assets/logo.jpg" alt="UK Shoes logo">
+    <div class="pre-logo">UK<span>.</span>SHOES</div>
+    <div class="pre-bar"><span></span></div>
+    <div class="pre-text">STEP DIFFERENT</div>
+  </div>
+</div>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<div class="blob-field" aria-hidden="true">
+  <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+</div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header" id="header">
+  <a href="#/home" class="brand" data-link aria-label="UK Shoes home">
+    <span class="brand-mark" title="UK SHOES logo"><img src="assets/logo.jpg" alt="UK SHOES"></span>
+    <span class="brand-text">SHOES<span class="dot">.</span></span>
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#/home" data-link data-nav="home">Home</a>
+    <a href="#/shop" data-link data-nav="shop">Collection</a>
+    <a href="#/about" data-link data-nav="about">Our Story</a>
+    <a href="#/contact" data-link data-nav="contact">Contact</a>
+  </nav>
+  <div class="header-actions">
+    <button class="icon-btn" id="searchToggle" aria-label="Search">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    </button>
+    <button class="icon-btn cart-btn" id="cartToggle" aria-label="Open cart">
+      <svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 002 1.6h7.7a2 2 0 002-1.6L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <a href="#/admin" data-link class="admin-link" data-nav="admin">Admin</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-box">
+    <label for="globalSearch">What are you looking for?</label>
+    <input type="text" id="globalSearch" placeholder="Search sneakers, boots, brands..." autocomplete="off">
+    <div class="search-results" id="searchResults"></div>
+    <button class="search-close" id="searchClose">ESC to close</button>
+  </div>
+</div>
+
+<main id="app" class="app"></main>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="brand-mark big"><img src="assets/logo.jpg" alt="UK SHOES"></div>
+      <h3>SHOES<span class="dot">.</span></h3>
+      <p>Premium footwear, curated for the streets of Duhok and beyond. Step different.</p>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/uk.shoess" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+        <a href="tel:+9647508945879" aria-label="Call us">PH</a>
+        <a href="#/contact" data-link aria-label="Location">MP</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <a href="#/home" data-link>Home</a>
+      <a href="#/shop" data-link>Collection</a>
+      <a href="#/about" data-link>Our Story</a>
+      <a href="#/contact" data-link>Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Categories</h4>
+      <a href="#/shop?cat=Sneakers" data-link>Sneakers</a>
+      <a href="#/shop?cat=Boots" data-link>Boots</a>
+      <a href="#/shop?cat=Formal" data-link>Formal</a>
+      <a href="#/shop?cat=Sports" data-link>Sports</a>
+    </div>
+    <div class="footer-col">
+      <h4>Visit Us</h4>
+      <p>Kani Mohammadke<br>Duhok 42001, Iraq</p>
+      <a href="tel:+9647508945879">+964 750 894 5879</a>
+      <a href="https://www.instagram.com/uk.shoess" target="_blank" rel="noopener">@uk.shoess</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> UK SHOES. All rights reserved.</span>
+    <span>Made for the steps you take.</span>
+  </div>
+</footer>
+
+<div class="cart-backdrop" id="cartBackdrop"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+  <div class="cart-head">
+    <h2>Your Bag <span id="cartCount2">(0)</span></h2>
+    <button class="icon-btn" id="cartClose" aria-label="Close cart"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot" id="cartFoot"></div>
+</aside>
+
+<div class="modal-root" id="modalRoot"></div>
+<div class="toast-root" id="toastRoot"></div>
+
+<script src="js/imported-products.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/admin.js"></script>
+
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"><span id="cursorLabel"></span></div>
+<div class="page-wipe" id="pageWipe" aria-hidden="true"></div>
+</body>
+</html>
