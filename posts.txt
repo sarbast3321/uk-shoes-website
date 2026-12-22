@@ -1,0 +1,5 @@
+# Paste your Instagram post / reel links below, one per line.
+# Then run:  node tools/import-instagram.js
+# Example:
+# https://www.instagram.com/p/ABC123xyz/
+# https://www.instagram.com/reel/DEF456abc/
